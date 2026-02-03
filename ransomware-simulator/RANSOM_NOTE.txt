@@ -1,0 +1,6 @@
+
+    YOUR FILES ARE ENCRYPTED!
+
+    This is a ransomware simulation.
+    To recover your files, use the decryptor tool.
+    
